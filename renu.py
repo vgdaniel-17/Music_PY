@@ -1,7 +1,7 @@
 import os
 import re
 
-folder = r"E:\Music Py\Abel"
+folder = r"/run/media/vgdaniel/ESD-USB/Music"
 
 def safe_rename(path, new_name):
     base, ext = os.path.splitext(new_name)

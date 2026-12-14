@@ -2,8 +2,8 @@ import os
 from yt_dlp import YoutubeDL
 
 # ===== SETĂRI =====
-output_folder = r"E:\Music Py\Abel"
-playlist_url = "https://www.youtube.com/playlist?list=PLoe_q0X1XB7W-2WWbDxA4qup5_S_DJqKR"
+output_folder = r"Music_YT"
+playlist_url = "https://youtube.com/playlist?list=PLY6kkB_d4CPK2pc4pjduScDHUlFPd6geM&si=LZpqxc_nLlulpg_c"
 start_index = 12
 
 os.makedirs(output_folder, exist_ok=True)
@@ -20,7 +20,7 @@ ydl_opts = {
         'preferredcodec': 'mp3',
         'preferredquality': '320',
     }],
-    'ffmpeg_location': r"C:\ffmpeg\ffmpeg-7.1.1-essentials_build\bin\ffmpeg.exe",
+    'ffmpeg_location': '/usr/bin/ffmpeg',
     'keepvideo': False,
     'quiet': False,
     'no_warnings': True,
